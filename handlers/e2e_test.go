@@ -29,7 +29,7 @@ func TestLiveProceduralPhaseServerE2E(t *testing.T) {
 	defer cancel()
 
 	appCfg := config.DefaultAppConfig()
-	appCfg.PhaseServer.BaseURL = "http://127.0.0.1:30180"
+	appCfg.PhaseServer.BaseURL = "http://127.0.0.1:31180"
 	appCfg.PhaseServer.RootTopic = fmt.Sprintf("ocr.e2e_%d", time.Now().UnixNano())
 	appCfg.PhaseServer.Collection = fmt.Sprintf("ocr_e2e_%d", time.Now().UnixNano())
 

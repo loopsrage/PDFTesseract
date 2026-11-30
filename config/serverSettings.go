@@ -64,7 +64,7 @@ func (a AppConfig) EngineConfig() docpipeline.Config {
 // DefaultAppConfig returns canonical defaults targeting Minikube proceduralphaseserver (:30180).
 func DefaultAppConfig() AppConfig {
 	base := docpipeline.DefaultConfig()
-	base.PhaseServer.BaseURL = "http://127.0.0.1:30180"
+	base.PhaseServer.BaseURL = "http://127.0.0.1:31180"
 	base.PhaseServer.Collection = "ocr_artifacts"
 	base.PhaseServer.RootTopic = "ocr.documents"
 	base.PhaseServer.ServiceName = "pdftesseract"
