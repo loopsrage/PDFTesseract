@@ -3,7 +3,7 @@ module Tesseract
 go 1.27
 
 require (
-	github.com/loopsrage/go_mltools v0.0.0-20261125003425-93ce8e6c1f96
+	github.com/loopsrage/go_proceduralphasespace v0.0.0-20261215181500-c9faf0500000
 	github.com/loopsrage/gotools v0.0.0-20261124232618-0f20d1ea997d
 )
 
@@ -14,8 +14,9 @@ require (
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/jolestar/go-commons-pool/v2 v2.1.2 // indirect
 	github.com/klippa-app/go-pdfium v1.21.5 // indirect
-	github.com/loopsrage/go_torch v0.0.0-20261124235520-2a4dbffa292f // indirect
-	github.com/loopsrage/tensor v0.0.0-20261124224756-7fcd0ef9ee47 // indirect
+	github.com/loopsrage/go_mltools v0.0.0-20261208020823-896f0738b4c3 // indirect
+	github.com/loopsrage/go_torch v0.0.0-20261126171823-9a46af4c4ef7 // indirect
+	github.com/loopsrage/tensor v0.0.0-20261208020821-45ce7aab1a83 // indirect
 	github.com/mailru/easyjson v0.7.7 // indirect
 	github.com/ollama/ollama v0.40.16 // indirect
 	github.com/otiai10/gosseract/v2 v2.4.1 // indirect
@@ -27,3 +28,13 @@ require (
 	golang.org/x/text v0.44.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
+
+replace github.com/loopsrage/go_proceduralphasespace => ../go_proceduralphasespace
+
+replace github.com/loopsrage/tensor => ../tensor
+
+replace github.com/loopsrage/go_mltools => ../go_mltools
+
+replace github.com/loopsrage/go_torch => ../go_torch
+
+replace github.com/loopsrage/gotools => ../gotools
